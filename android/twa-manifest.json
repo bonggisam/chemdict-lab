@@ -1,0 +1,42 @@
+{
+  "packageId": "kr.chemdict.lab",
+  "host": "bonggisam.github.io",
+  "name": "ChemDict Lab",
+  "launcherName": "ChemDict Lab",
+  "display": "standalone",
+  "themeColor": "#FFFFFF",
+  "themeColorDark": "#0B1F1A",
+  "navigationColor": "#FFFFFF",
+  "navigationColorDark": "#0B1F1A",
+  "navigationDividerColor": "#FFFFFF",
+  "navigationDividerColorDark": "#0B1F1A",
+  "backgroundColor": "#F7F8F7",
+  "enableNotifications": false,
+  "startUrl": "/chemdict-lab/?src=android",
+  "iconUrl": "https://bonggisam.github.io/chemdict-lab/logo-512.png",
+  "maskableIconUrl": "https://bonggisam.github.io/chemdict-lab/logo-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./chemdict-upload.keystore",
+    "alias": "chemdict"
+  },
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://bonggisam.github.io/chemdict-lab/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://bonggisam.github.io/chemdict-lab/",
+  "minSdkVersion": 24,
+  "orientation": "default",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "displayOverride": []
+}

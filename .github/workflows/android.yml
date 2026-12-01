@@ -1,0 +1,38 @@
+# 안드로이드 앱(웹앱을 감싸는 TWA) 빌드 — android/ 를 바꿔 올리면 돌아감.
+# 결과: 서명하지 않은 AAB(구글 플레이용, 받아서 업로드 키로 서명) + 시험용 APK(디버그 키)를 사전 릴리스로 올림.
+# 업로드 키는 저장소에 넣지 않는다 (사용자 컴퓨터에만 보관, android/README.md).
+name: android
+on:
+  push:
+    branches: [main, v2.2]
+    paths: ['android/**', '.github/workflows/android.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Build AAB + APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          ./gradlew --no-daemon bundleRelease assembleDebug
+      - name: Publish prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(grep -m1 'versionName' android/app/build.gradle | sed 's/.*"\(.*\)".*/\1/')
+          C=$(grep -m1 'versionCode' android/app/build.gradle | awk '{print $2}')
+          cp android/app/build/outputs/bundle/release/app-release.aab chemdict-lab-${V}-${C}-unsigned.aab
+          cp android/app/build/outputs/apk/debug/app-debug.apk chemdict-lab-${V}-${C}-test.apk
+          gh release create "android-${V}-${C}-run${{ github.run_number }}" --prerelease --target "${{ github.sha }}" \
+            --title "Android ${V} (${C}) build ${{ github.run_number }}" \
+            --notes "서명 전 AAB(플레이 업로드용, 업로드 키로 서명해야 함)와 시험용 APK(디버그 키 — 주소 막대가 보일 수 있음)." \
+            chemdict-lab-${V}-${C}-unsigned.aab chemdict-lab-${V}-${C}-test.apk
