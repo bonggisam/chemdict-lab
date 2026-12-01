@@ -1,0 +1,38 @@
+[App name] (max 30)
+ChemDict Lab: Sensor Science
+
+[Short description] (max 80)
+Arduino sensor science lab. No coding: plug in, measure, graph. Free.
+
+[Full description] (max 4000)
+ChemDict Lab records science experiment data from an Arduino board and low-cost sensors and helps students read the graph. It was made by a high-school chemistry teacher for real classes, and it is free.
+
+WHY
+· Commercial data-logging kits are too expensive for every lab group and break easily.
+· Arduino sensors are cheap to replace.
+· No coding: pick a sensor, follow the wiring picture, start measuring.
+· Clubs and personal projects can collect data and check sensor accuracy.
+
+FEATURES
+· 140+ sensors: temperature, pH, pressure, CO₂, light, conductivity, force, distance and more
+· Experiments linked to Korean middle- and high-school textbook activities (2022 curriculum)
+· Measure right away with this device's own sensors: sound, light, motion
+· Graph tools: curve fitting, tangent (instantaneous rate), area, plateau, range mean
+· Sensor check: compare with reference values and see the error
+· Reagent notes, step-by-step procedures, worksheets
+· Export CSV and run files; compare a whole class
+· 10 screen designs
+· Accessibility: values read aloud, large-button view, wiring as text, color names
+· Try without a board: every screen works in demo mode
+
+CONNECTION
+· Bluetooth: Arduino UNO R4 WiFi, UNO Q
+· The board program is installed free from the ChemDict Lab web app on a computer.
+· Requires the Chrome browser (preinstalled on most Android devices).
+
+PRIVACY
+No account. Measurements, photos, worksheets and names never leave your device. Only anonymous screen counts are kept.
+
+10 languages: Korean, English, Japanese, Simplified Chinese, Spanish, French, German, Portuguese, Vietnamese, Indonesian
+
+Arduino is a trademark of Arduino SA. This app is not an official Arduino product and is not affiliated with any textbook publisher.

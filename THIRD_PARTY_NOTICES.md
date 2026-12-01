@@ -24,5 +24,12 @@ ChemDict Lab은 아래 오픈소스를 사용합니다. 각 소프트웨어의 �
 
 LGPL 라이브러리가 링크된 hex 파일은 `firmware/LICENSE`의 추가 허가에 따라 펌웨어 소스(이 저장소 firmware/)로 다시 링크할 수 있습니다.
 
+## 안드로이드 앱 (android/)
+| 이름 | 쓰임 | 라이선스 |
+|---|---|---|
+| Bubblewrap 앱 틀 (GoogleChromeLabs/bubblewrap) | TWA 프로젝트 틀 (빌드 설정·LauncherActivity 등) | Apache-2.0 |
+| android-browser-helper (com.google.androidbrowserhelper) | Chrome으로 웹앱 열기 (TWA) | Apache-2.0 |
+| AndroidX Browser | Custom Tabs·TWA 연결 | Apache-2.0 |
+
 ## 상표
 Arduino는 Arduino SA의 상표입니다. ChemDict Lab은 Arduino 공식 제품이 아니며, Arduino와 함께 쓸 수 있는(for Arduino) 앱입니다. 센서·보드 제품명은 각 회사의 상표이며, 호환 여부를 알리는 데만 씁니다.
