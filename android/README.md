@@ -26,7 +26,7 @@
 TWA는 `https://bonggisam.github.io/.well-known/assetlinks.json`이 있어야 주소 막대 없이 열린다. 주소의 맨 앞(도메인 뿌리)이라 이 저장소가 아니라 **사용자 사이트 저장소 `bonggisam/bonggisam.github.io`** 에 둬야 한다.
 1. GitHub에서 공개 저장소 `bonggisam.github.io`를 만든다 (이미 있으면 그대로).
 2. `android/assetlinks/` 안의 `.well-known/assetlinks.json`·`.nojekyll`·`index.html`(→ /chemdict-lab/로 이동)을 그 저장소 맨 위에 올린다.
-3. 플레이에 처음 올린 뒤 Play Console → 테스트 및 출시 → 설정 → 앱 서명에서 **앱 서명 키 SHA-256**을 복사해 `sha256_cert_fingerprints`에 한 줄 더 넣는다 (업로드 키 + 앱 서명 키 둘 다).
+3. 플레이에 처음 올린 뒤 Play Console → 테스트 및 출시 → 설정 → 앱 서명에서 **앱 서명 키 SHA-256**을 복사해 `sha256_cert_fingerprints`에 한 줄 더 넣는다 (업로드 키 + 앱 서명 키 둘 다). 앱 서명 키 SHA-256: `9B:AF:37:B3:78:BD:D3:C7:57:E0:2C:0D:B6:51:39:22:41:66:76:DE:D9:3E:28:1C:B2:57:A5:F8:EE:FD:18:35` (2026-12-02 넣음).
 
 ## 플레이 출시 순서
 

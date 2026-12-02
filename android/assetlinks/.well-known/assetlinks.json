@@ -1,11 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "kr.chemdict.lab",
       "sha256_cert_fingerprints": [
-        "5C:3B:CC:35:6C:01:62:B1:4C:CB:E1:FC:00:1C:B6:9D:B3:73:58:AE:61:3D:4C:F5:36:0D:06:71:D4:43:4A:0C"
+        "5C:3B:CC:35:6C:01:62:B1:4C:CB:E1:FC:00:1C:B6:9D:B3:73:58:AE:61:3D:4C:F5:36:0D:06:71:D4:43:4A:0C",
+        "9B:AF:37:B3:78:BD:D3:C7:57:E0:2C:0D:B6:51:39:22:41:66:76:DE:D9:3E:28:1C:B2:57:A5:F8:EE:FD:18:35"
       ]
     }
   }
