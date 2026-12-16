@@ -35,5 +35,24 @@ export function track(kind: TrackKind, name: string | undefined | null) {
   send(path);
 }
 
+/** 안드로이드 앱(TWA, kr.chemdict.lab)에서 열렸는지: 시작 주소의 ?src=android 또는 앱이 넘겨 준 들어온 경로.
+ *  앱 안에서 다른 화면으로 가도 기억하도록 이 탭에만 적어 둔다 (sessionStorage). */
+const ANDROID_KEY = 'chemdict.src.android';
+export function isAndroidApp(): boolean {
+  if (typeof window === 'undefined') return false;
+  try {
+    if (sessionStorage.getItem(ANDROID_KEY) === '1') return true;
+    const hit = new URLSearchParams(location.search).get('src') === 'android'
+      || (typeof document !== 'undefined' && document.referrer.startsWith('android-app://kr.chemdict.lab'));
+    if (hit) sessionStorage.setItem(ANDROID_KEY, '1');
+    return hit;
+  } catch { return false; }
+}
+
+/** 앱을 열 때 한 번: 안드로이드 앱이면 app/android 로 센다 (통계의 방문 주소에는 ?src= 가 남지 않으므로 따로) */
+export function trackOpen() {
+  if (isAndroidApp()) track('app', 'android');
+}
+
 /** 시험용 */
 export function _resetTrack() { sent.clear(); }

@@ -37,6 +37,12 @@ export default defineConfig({
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         cleanupOutdatedCaches: true,
         navigateFallback: 'index.html',
+        // 화면 글꼴(앱 안에 든 Pretendard 조각 92개, 3 MB): 미리 다 받지 않고, 쓴 조각만 기기에 남겨 오프라인에서도 같은 글꼴
+        runtimeCaching: [{
+          urlPattern: /\/fonts\/pretendard\/.*\.woff2$/,
+          handler: 'CacheFirst',
+          options: { cacheName: 'chemdict-fonts', expiration: { maxEntries: 120, maxAgeSeconds: 60 * 60 * 24 * 365 } },
+        }],
       },
     }),
   ],

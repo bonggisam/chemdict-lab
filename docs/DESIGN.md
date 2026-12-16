@@ -85,7 +85,7 @@
 
 ## 4. 글자
 
-- 글꼴: **Pretendard Variable** 하나 (웹은 jsDelivr CDN, 애플 앱은 시스템 글꼴)
+- 글꼴: **Pretendard Variable** 하나 (웹은 앱 안에 든 파일 `web/public/fonts/pretendard/` — 학교망이 외부 주소를 막아도 같은 글꼴, 애플 앱은 시스템 글꼴)
 - 숫자는 항상 `tabular-nums` (자릿수 정렬)
 
 | 단계 | 크기 | 쓰는 곳 |

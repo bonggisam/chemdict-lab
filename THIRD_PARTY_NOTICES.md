@@ -11,7 +11,7 @@ ChemDict Lab은 아래 오픈소스를 사용합니다. 각 소프트웨어의 �
 | TypeScript | Apache-2.0 | https://github.com/microsoft/TypeScript |
 | GoatCounter count.js (웹앱이 실행 중에 불러오는 익명 통계 스크립트, 저장소에는 들어 있지 않음) | EUPL-1.2 | https://github.com/arp242/goatcounter |
 
-글꼴은 앱에 들어 있지 않습니다. 기기에 Pretendard(SIL OFL 1.1)가 있으면 쓰고, 없으면 시스템 글꼴을 씁니다.
+웹앱에는 화면 글꼴 Pretendard 1.3.9(© 2021 길형진, SIL Open Font License 1.1, https://github.com/orioncactus/pretendard)가 들어 있습니다 (`web/public/fonts/pretendard/`, 라이선스 글은 그 폴더 css 파일 머리에 있음). 애플 앱은 시스템 글꼴을 씁니다.
 
 ## 펌웨어 (firmware/, web/public/firmware/*.hex)
 | 이름 | 라이선스 | 출처 |

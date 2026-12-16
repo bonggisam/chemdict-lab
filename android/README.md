@@ -44,5 +44,5 @@ TWA는 `https://bonggisam.github.io/.well-known/assetlinks.json`이 있어야 �
 
 ## 웹앱 쪽
 
-- 시작 주소에 `?src=android`가 붙는다 (통계에서 안드로이드 앱 사용을 구분할 수 있음).
+- 시작 주소에 `?src=android`가 붙는다. 웹 `lib/analytics.ts`의 `isAndroidApp()`이 이것(또는 앱이 넘긴 들어온 경로)을 읽어 `app/android`로 한 번 센다 — 방문 통계의 주소에는 `?src=`가 남지 않으므로 따로 센다. 안드로이드 앱에서만 보일 것(후원 버튼 등)도 이 함수로 가른다.
 - 안드로이드 Chrome은 Web Bluetooth를 지원한다. USB(Web Serial)는 컴퓨터 Chrome에서 쓴다.
